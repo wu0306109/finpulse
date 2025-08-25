@@ -24,6 +24,13 @@
       "args": ["dev", "-p", "6006"],
       "console": "integratedTerminal",
       "skipFiles": ["<node_internals>/**"]
+    },
+    {
+      "name": "Docker: build finpulse image",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "docker build -t finpulse .",
+      "cwd": "${workspaceFolder}"
     }
   ]
 }
